@@ -1,16 +1,14 @@
-## Hi, I'm Martin 👋
+## Hi, I'm Martin
 
-Welcome to my GitHub! I'm a university student from Bulgaria, currently studying in Klagenfurt, Austria and building my skills in **software development and robotics engineering**. I enjoy learning how things operate under the hood and working on projects that help me grow my skills and turn ideas into real applications.
+I am a Robotics and Artificial Intelligence student based in Klagenfurt, Austria, originally from Bulgaria. I focus on software engineering, machine learning, and understanding how systems operate at both the hardware and software levels.
 
-### 👨‍💻 A bit about me
-- 🎓 Pursuing a B.Sc. in **Robotics & Artificial Intelligence** at Alpen-Adria-Universität Klagenfurt
-- 🌱 Currently learning:
-  - **ML & Data:** PyTorch, scikit-learn, pandas, NumPy, Matplotlib
-  - **Systems & Hardware:** Control systems and digital circuits
-- 🛠️ Building university and small personal projects to grow my skills
-- 💡 Always curious, motivated, and ready to take on new challenges
+### About
+- **Education:** B.Sc. in Robotics & Artificial Intelligence at Alpen-Adria-Universität Klagenfurt
+- **Current Focus:** Machine learning, control systems, and circuits
+- **Projects:** Developing academic and personal applications to turn theory into functional software
 
-### 🔧 Tech Stack
+### Tech Stack
 - **Languages:** C#, Python, JavaScript, SQL
-- **Web Development:** HTML, CSS, .NET / ASP.NET
-- **Systems & Tools:** Git, VS Code, LaTeX, Logisim
+- **Frameworks & Web:** .NET, ASP.NET, HTML, CSS
+- **ML & Data:** PyTorch, scikit-learn, pandas, NumPy, Matplotlib
+- **Tools & Hardware:** Git, VS Code, LaTeX, Logisim
